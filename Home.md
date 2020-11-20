@@ -1,0 +1,9 @@
+<p align="center">
+  <img src="https://www.eaca-inspire.eu/wp-content/uploads/2017/10/EPHEC-logo-160x49.png">
+</p>
+
+<h1 align="center">Projet Python : Développement Informatique (T201)</h1>
+
+<p align="center">
+  DAXHELET Nicolas & DELANNOIT Grégoire
+</p>
