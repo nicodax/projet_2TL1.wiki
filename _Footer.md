@@ -1,1 +1,1 @@
-<img align="right" height="75" src="https://content.digitalwallonia.be/profile/11803-20160530123607000/ephec-logo.png">
+<img align="right" height="40" src="https://content.digitalwallonia.be/profile/11803-20160530123607000/ephec-logo.png">
