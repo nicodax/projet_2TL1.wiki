@@ -1,1 +1,1 @@
-Diagramme de classes
+[[images/umlDiagram.png]]
