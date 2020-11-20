@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Accueil](https://github.com/nicodax/projet_2TL1/wiki)
+* [MVP]()
 
 **Cahier des Charges**
 
@@ -14,3 +15,5 @@
 * [Charte graphique / Ergonomie]()
 * [Enveloppe budgétaire]()
 * [Planification]()
+* [Diagramme de classes]()
+* [Diagramme d'architecture]()
