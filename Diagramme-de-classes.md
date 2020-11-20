@@ -1,1 +1,1 @@
-[[D:\nicol\OneDrive - EPHEC asbl\BLOC2\T201 - Développement Informatique II\T2012\Projet\wiki\architectureDiagram]]
+Diagramme de classes
