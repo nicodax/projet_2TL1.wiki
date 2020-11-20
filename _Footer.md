@@ -1,1 +1,1 @@
-<img align="left" width="100" height="100" src="http://www.fillmurray.com/100/100">
+<img align="right" height="75" src="https://content.digitalwallonia.be/profile/11803-20160530123607000/ephec-logo.png">
