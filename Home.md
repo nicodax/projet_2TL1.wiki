@@ -5,7 +5,7 @@
 <h1 align="center">Projet Python : Développement Informatique (T201)</h1>
 
 <p align="center">
-  DAXHELET Nicolas & DELANNOIT Grégoire
+  Groupe 9 : DAXHELET Nicolas & DELANNOIT Grégoire
 </p>
 <p align="center">
   Professeur : VAN DEN SCHRIECK Virginie
