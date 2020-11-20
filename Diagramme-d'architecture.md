@@ -1,1 +1,1 @@
-Diagramme d'architecture
+[[images/architectureDiagram.png]]
