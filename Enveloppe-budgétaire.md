@@ -1,1 +1,1 @@
-Enveloppe budgétaire
+Aucune somme d’argent n’est allouée au projet mais une récompense nous sera tout de même attribuée. Celle-ci se comptera en ECTS et en vaudra 5.
