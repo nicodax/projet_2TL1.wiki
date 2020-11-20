@@ -1,1 +1,3 @@
-Présentation du client
+En ces temps de crise, nous trouvons que le partage de synthèses et de notes est moins aisé. Le confinement et la distance qu’il impose ne facilitant pas la communication, nous souhaitons une application permettant la conception et le partage de synthèse.
+
+Dans un premier temps, le projet est destiné à un utilisateur unique. Dans le but de faciliter une éventuelle transition vers une application connectée, nous allons concevoir le squelette de notre projet sur un modèle compatible avec cette idée en tête.
