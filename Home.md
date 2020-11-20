@@ -7,3 +7,9 @@
 <p align="center">
   DAXHELET Nicolas & DELANNOIT Grégoire
 </p>
+<p align="center">
+  Professeur : VAN DEN SCHRIECK Virginie
+</p>
+<p align="center">
+  Année académique 2020-2021
+</p>
