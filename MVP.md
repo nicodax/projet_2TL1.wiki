@@ -22,9 +22,3 @@ Le programme doit permettre de récupérer un fichier enregistré sur la BDD et 
 Le programme doit permettre de récupérer un fichier enregistré sur la BDD, de le stocker en local provisoirement dans un dossier temporaire, de l’envoyer à l’éditeur de texte du programme et enfin de le renvoyer à la BDD pour le sauvegarder.
 
 Le dossier temporaire est vidé à chaque fois que l’utilisateur effectue un « push » et que celui-ci est accepté par la BDD.
-
-### Exécuter un code source
-
-Le programme doit permettre d’interpréter le code source ouvert dans l’éditeur de texte. Pour ce faire, il sera nécessaire de préciser au programme où se trouve l’interpréteur python.
-
-Il sera également nécessaire d’implémenter une nouvelle fenêtre « résultats » : celle-ci récupèrera les standard output et les standard error afin de pouvoir observer les résultats d’une exécution.
