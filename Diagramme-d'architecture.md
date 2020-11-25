@@ -14,6 +14,8 @@ Si l'utilisateur désire modifier le contenu d'un fichier, il est redirigé sur 
 
 Pour utiliser l'interface console (CLI sur le schéma), l'utilisateur doit ouvrir le cmd prompt.
 
+L'interface console est en contact direct avec les données de login et avec les fichiers de données à proprement parler.
+
 Depuis cette interface, l'utilisateur est capable de lister l'entièreté des fichiers disponibles au programme, de les trier sur base de leurs étiquettes, de changer le nom d'un fichier, de le déplacer ou bien de l'ouvrir pour en modifier le contenu.
 
 En cas d'ouverture du fichier, l'utilisateur est redirigé sur l'éditeur de fichier (cfr. Interface graphique ; l'éditeur de fichier est partagé par les deux interfaces).
