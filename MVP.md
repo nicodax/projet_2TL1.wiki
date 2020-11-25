@@ -19,6 +19,11 @@ Le programme doit être capable d'ouvrir un fichier dont il connait l'existence 
 
 Le programme doit permettre d’enregistrer les fichiers crées et/ou modifiés afin de pouvoir y avoir accès en dehors du programme.
 
-### Tri de notes
+### Trier des notes
 
-Le programme doit permettre de 
+Le programme doit être capable de lister l'entièreté des fichiers qu'il connait.
+
+Il doit également être capable de filtrer ces fichiers sur base :
+
+* Du cours auquel ils font référence ;
+* De leurs étiquettes (attribution subjective propre à l'utilisateur) ;
