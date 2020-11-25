@@ -1,25 +1,21 @@
-### Ecrire des notes
+### Créer des notes
 
 Le programme doit intégrer un éditeur de texte permettant de faire deux choses :
 * Écrire un fichier texte comportant des options de format de texte et de mise en forme.
 * Écrire un script python.
 
-Le programme doit donner la possibilité,lors de la création du fichier, de déterminer l’extension du fichier (.txt ou .py).
-
-### Enregistrer des notes
-
-Le programme doit permettre d’enregistrer les fichiers crées dans une base de données. Celle-ci sera accessible en local uniquement mais nous laissons la possibilité d’implémenter un service web afin de communiquer avec la BDD en utilisant internet comme support.
-
-### Télécharger des notes
-
-Le programme doit permettre de récupérer un fichier enregistré sur la BDD et de l’enregistrer en local afin de pouvoir l’utiliser en dehors du programme.
+Le programme doit permettre d'enregistrer des fichiers créés en local.
+Le programme doit donner la possibilité, lors de la création du fichier, de déterminer l’extension du fichier (.txt ou .py).
 
 ### Modifier des notes
 
-Le programme doit permettre de récupérer un fichier enregistré sur la BDD, de le stocker en local provisoirement dans un dossier temporaire, de l’envoyer à l’éditeur de texte du programme et enfin de le renvoyer à la BDD pour le sauvegarder.
+Le programme doit permettre de récupérer un fichier enregistré en local, de l’envoyer à l’éditeur de texte du programme pour le travailler, et enfin de sauvegarder les modifications.
 
-Le dossier temporaire est vidé à chaque fois que l’utilisateur effectue un «push» et que celui-ci est accepté par la BDD.
+### Trier des notes
 
-### Exécuter un code source
+Le programme doit être capable de lister l'entièreté des fichiers qu'il connait.
 
-Le programme doit permettre d’interpréter le code source ouvert dans l’éditeur de texte.Pour ce faire, il sera nécessaire de préciser au programme où se trouve l’interpréteur python. Il sera également nécessaire d’implémenter une nouvelle fenêtre «résultats» : celle-ci récupérera les standard output et les standard error afin de pouvoir observer les résultats d’une exécution.
+Il doit également être capable de filtrer ces fichiers sur base :
+
+* Du cours auquel ils font référence ;
+* De leurs étiquettes (attribution subjective propre à l'utilisateur) ;
