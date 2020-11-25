@@ -1,6 +1,6 @@
 **Pour plus de précisions sur le fonctionnement des classes et méthodes du diagramme, se référer à la documentation du fichier classes.py**
 
-<p align="center>[[images/umlDiagram.png]]</p>
+<p align="center">[[images/umlDiagram.png]]</p>
 
 Les classes Admins et Students héritent de la classe User.
 
