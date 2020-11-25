@@ -1,4 +1,4 @@
-[[images/architectureDiagram.png]]
+<p align="center">[[images/architectureDiagram.png]]</p>
 
 Au départ, l'utilisateur a deux possibilités : ouvrir l'interface graphique ou l'interface en ligne de commande.
 
