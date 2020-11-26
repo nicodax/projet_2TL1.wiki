@@ -16,4 +16,5 @@
 * [Enveloppe budgétaire](https://github.com/nicodax/projet_2TL1/wiki/Enveloppe-budgétaire)
 * [Planification](https://github.com/nicodax/projet_2TL1/wiki/Planification)
 * [Diagramme de classes](https://github.com/nicodax/projet_2TL1/wiki/Diagramme-de-classes)
+* [Diagramme d'architecture](https://github.com/nicodax/projet_2TL1/wiki/Diagramme-d'architecture)
 * [Diagramme d'utilisation](https://github.com/nicodax/projet_2TL1/wiki/Diagramme-d'utilisation)
