@@ -1,6 +1,6 @@
 ## Lundi 07/12:
 * <del>Réalisation du plan de travail.</del>
-* Méthode do_sort (cli).
+* <del>Méthode do_sort (cli).</del>
 * <del>Séparer les diagrammes du CdC sur github.</del>
 * Ajout d'une nouvelle page avec les points forts et faibles de l'organisation.
 * Mise à jour du diagramme d'architecture.
