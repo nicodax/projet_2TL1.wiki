@@ -4,7 +4,7 @@
 * <del>Séparer les diagrammes du CdC sur github.</del>
 * Ajout d'une nouvelle page avec les points forts et faibles de l'organisation.
 * Mise à jour du diagramme d'architecture.
-* Association automatique à un cours lors de la création du fichier.
+* <del>Association automatique à un cours lors de la création du fichier.</del>
 
 ## Mardi 08/12:
 * Ecriture des docstrings.
