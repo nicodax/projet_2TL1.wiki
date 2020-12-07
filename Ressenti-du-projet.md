@@ -30,18 +30,13 @@ La communication a été difficile a mettre en place.
 
 Nous ne nous connaissions que depuis peu de temps et nous avons mis un certain temps a nous habituer au rythme de travail de l'autre.
 
-Les deux premieres semaines de travail sur notre projet ont été vraiment épuisantes pour moi. L'inconnu d'un nouveau language de programmation mêlé à de nouvelles techniques plus avancées de programmation et a un projet relativement flou dans ses implications et sa charge de travail a été difficile a pour nous deux.
+Les deux premieres semaines de travail sur notre projet ont été vraiment épuisantes pour moi. L'inconnu d'un nouveau language de programmation mêlé à de nouvelles techniques plus avancées de programmation et a un projet relativement flou dans ses implications et sa charge de travail a été difficile pour nous deux.
 
 Heureusement, le sentiment de se voir avancer et de résoudre les différents problèmes et obstacles au fur et a mesure a gardé la motivation élevée en ce qui me concerne.
 
-J'ai rarement autant donné de moi-même dans un projet scolaire.
-
 La difficulté principale a donc été de débloquer les ressources pour ne pas baisser les bras et se laisser prendre trop de retard au niveau des échéances.
 
-Une autre difficulté, en tout cas en ce qui me concerne, c'est de gérer le stress.
-
-Je ne sais pas si je suis particulièrement lent a programmer, si ce projet est vraiment plus exigeant en terme de temps que ce à quoi j'ai été habitué tout au long de mon parcours academique a rallonge, ou si l'ampleur du projet que nous avions en cours de quadrimestre était trop ambitieuse.
-Quoi qu'il en soit jamais je n'ai donné autant de moi même dans un projet, a passer des journées et des nuits entières scotché a PyCharm et mon terminal, sans jamais me sentir "à l'aise" avec l'avancement des choses ou ne fût-ce que la tête hors de l'eau.
+Une autre difficulté, en tout cas en ce qui me concerne, c'est de gérer le stress. Je n'ai donné autant de moi même dans un projet, a passer des journées et des nuits entières scotché a PyCharm et mon terminal, sans jamais me sentir "à l'aise" avec l'avancement des choses ou ne fût-ce que la tête hors de l'eau.
 
 Ceci-dit je dois dire que la satisfaction que je retire de voir le projet grandir et ajouter toute une série d'outils à ma formation tels que les modules kivy (que je maudit en passant), cli, pickle, etc.
 
