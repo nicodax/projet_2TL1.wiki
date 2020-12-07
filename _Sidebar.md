@@ -2,6 +2,7 @@
 
 * [Accueil](https://github.com/nicodax/projet_2TL1/wiki)
 * [MVP](https://github.com/nicodax/projet_2TL1/wiki/MVP)
+* [Plan de travail](https://github.com/nicodax/projet_2TL1/wiki/Plan-de-travail)
 
 **Cahier des Charges**
 
@@ -15,6 +16,9 @@
 * [Charte graphique / Ergonomie](https://github.com/nicodax/projet_2TL1/wiki/Charte-graphique---Ergonomie)
 * [Enveloppe budgétaire](https://github.com/nicodax/projet_2TL1/wiki/Enveloppe-budgétaire)
 * [Planification](https://github.com/nicodax/projet_2TL1/wiki/Planification)
+
+**Diagrammes**
+
 * [Diagramme de classes](https://github.com/nicodax/projet_2TL1/wiki/Diagramme-de-classes)
 * [Diagramme d'architecture](https://github.com/nicodax/projet_2TL1/wiki/Diagramme-d'architecture)
 * [Diagramme d'utilisation](https://github.com/nicodax/projet_2TL1/wiki/Diagramme-d'utilisation)
