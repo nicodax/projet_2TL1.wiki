@@ -15,7 +15,7 @@
 * Programmation par contrat: tests unitaires (GUI).
 * Explication choix des valeurs des tests.
 
-## Jeudi 10/12 à dimaanche 13/12:
+## Jeudi 10/12 à dimanche 13/12:
 * Avancement de l'interface graphique.
 
 ## Lundi 14/12:
