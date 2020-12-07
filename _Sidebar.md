@@ -3,6 +3,7 @@
 * [Accueil](https://github.com/nicodax/projet_2TL1/wiki)
 * [MVP](https://github.com/nicodax/projet_2TL1/wiki/MVP)
 * [Plan de travail](https://github.com/nicodax/projet_2TL1/wiki/Plan-de-travail)
+* [Ressenti du projet](https://github.com/nicodax/projet_2TL1/wiki/Ressenti-du-projet)
 
 **Cahier des Charges**
 
