@@ -1,0 +1,22 @@
+## Lundi 07/12:
+* Réalisation du plan de travail.
+* Méthode do_sort (cli).
+* Séparer les diagrammes du CdC sur github.
+* Ajout d'une noouvelle page avec les points forts et faibles de l'organisation.
+* Mise à jour du diagramme d'architecture.
+* Association automatique à un cours lors de la création du fichier.
+
+## Mardi 08/12:
+* Ecriture des docstrings.
+* Organistion de la structure du GUI.
+
+## Mercredi 09/12:
+* Tests unitaires cli.
+* Programmation par contrat: tests unitaires (GUI).
+* Explication choix des valeurs des tests.
+
+## Jeudi 10/12 à dimaanche 13/12:
+* Avancement de l'interface graphique.
+
+## Lundi 14/12:
+* Derniere entrevue.
