@@ -2,7 +2,7 @@
 * <del>Réalisation du plan de travail.</del>
 * <del>Méthode do_sort (cli).</del>
 * <del>Séparer les diagrammes du CdC sur github.</del>
-* Ajout d'une nouvelle page avec les points forts et faibles de l'organisation.
+* <del>Ajout d'une nouvelle page avec les points forts et faibles de l'organisation.</del>
 * <del>Mise à jour du diagramme d'architecture.</del>
 * <del>Association automatique à un cours lors de la création du fichier.</del>
 
