@@ -2,8 +2,11 @@
 ### Facilités: 
 La thématique du sujet ayant été choisie par nous même, le projet était intéressant et amusant à
 concevoir. 
-Le début a été explosif et la motivation était là. L'entente est bonne au sein de l'équipe.
-Le travail sur le GUI et sur le kivy sont amusant et motivant.
+Le début a été explosif et la motivation était là. 
+L'entente est bonne au sein de l'équipe, malgré le fait que mon partenaire actuel m'était inconnu avant
+ce projet.
+Le travail sur le GUI et sur le kivy sont amusant et motivant, la volonté d'apprendre est présente mais la
+motivation l'est moins.
 
 ### Difficultés:
 La communication était difficile à cause de la distanciation sociale. Et vu que j'ai en horreur les
