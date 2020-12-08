@@ -9,7 +9,7 @@
 ## Mardi 08/12:
 * Ecriture des docstrings.
 * Organistion de la structure du GUI.
-* Ecriture de la description des outils utilisés !
+* <del>Ecriture de la description des outils utilisés !</del>
 
 ## Mercredi 09/12:
 * Tests unitaires cli.
