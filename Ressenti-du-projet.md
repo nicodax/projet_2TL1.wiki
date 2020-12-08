@@ -8,6 +8,7 @@
 * Le module cmd pour la création de l'interface en ligne de commande
 * Le module kivy pour la création de l'interface graphique
 * Le terminal Ubuntu (WSL) pour l'exécution du code et l'utilisation de la CLI
+* Discord, pour nos nombreuses réunion concernant le projet
 * Et enfin : W3Schools, UKOnline et StackOverflow, partenaires non-officiels de notre projet
 
 ## Delannoit Grégoire :
