@@ -7,8 +7,8 @@
 * <del>Association automatique à un cours lors de la création du fichier.</del>
 
 ## Mardi 08/12:
-* Ecriture des docstrings.
-* Organistion de la structure du GUI.
+* <del>Ecriture des docstrings.</del>
+* <del>Organistion de la structure du GUI.</del>
 * <del>Ecriture de la description des outils utilisés !</del>
 
 ## Mercredi 09/12:
