@@ -16,6 +16,10 @@
 * Programmation par contrat: tests unitaires (GUI).
 * Explication choix des valeurs des tests.
 
+## Jeudi 10/12:
+* Expications du fonctionnement des fonctions du module cli.cli_misc
+* Commentaires du code là où c'est nécessaire
+
 ## Jeudi 10/12 à dimanche 13/12:
 * Avancement de l'interface graphique.
 
