@@ -12,7 +12,7 @@ Nous avons organisé le code en différents packages :
     * Le fichier cli_common définit toutes les fonctions utilisées a fois pour la gestion des commandes administrateur et utilisateur
     * Le fichier cli_misc définit toutes les fonctions d'affichage console et de gestion des données persistantes du programme
 3. Le package gli comprend les scripts permettant la gestion des opérations de l'utilisateur dans l'interface graphique :
-    * [greg c'est pour toi tout ça]
+    * [greg]
 
 ## Présentation de l'organisation des tests unitaires :
 
@@ -28,7 +28,7 @@ Chacun des packages ci-dessus possède son propre set de tests unitaires. Ceux-c
     * Le fichier unittest_cli_student.py définit tous les tests unitaires s'appliquant au fichier cli_student.py
     * Les fichiers cli_common.py et cli_misc ne sont pas testés car les fonctions sont soit simples, robustes,éprouvées et elle mêmes utilisées dans les tests unitaires pour les fichiers cli_admin.py et cli_student.py (toutes les fonctions liées à pickle), soit difficilement testables (les fonctions d'affichage console).
 3. Pour le package gui :
-    * [greg c'est pour toi tout ça]
+    * [greg]
 
 ## Le package classes.unit_testing
 
@@ -36,4 +36,4 @@ Chacun des packages ci-dessus possède son propre set de tests unitaires. Ceux-c
 
 ## Le package gui.unit_testing
 
-[greg c'est pour toi]
+[greg]
