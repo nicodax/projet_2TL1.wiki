@@ -29,11 +29,3 @@ Chacun des packages ci-dessus possède son propre set de tests unitaires. Ceux-c
     * Les fichiers cli_common.py et cli_misc ne sont pas testés car les fonctions sont soit simples, robustes,éprouvées et elle mêmes utilisées dans les tests unitaires pour les fichiers cli_admin.py et cli_student.py (toutes les fonctions liées à pickle), soit difficilement testables (les fonctions d'affichage console).
 3. Pour le package gui :
     * [greg]
-
-## Le package classes.unit_testing
-
-## Le package cli.unit_testing
-
-## Le package gui.unit_testing
-
-[greg]
