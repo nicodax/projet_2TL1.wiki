@@ -1,0 +1,1 @@
+Dans le projet, nous utilison le module pickle afin d'assurer une forme de persistance dans nos données.
