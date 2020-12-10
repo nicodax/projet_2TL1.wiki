@@ -25,3 +25,10 @@ Chacun des packages ci-dessus possède son propre set de tests unitaires. Ceux-c
     * Les fichiers unittest_test_user_instances.py, unittest_test_file_instances.py et unittest_course_user_instances.py contiennent toutes les instances nécessaires aux tests de user.py, file.py et course.py
 2. Pour le package cli :
     * Le fichier unittest_cli_admin.py définit tous les tests unitaires s'appliquant au fichier cli_admin.py
+    * Le fichier unittest_cli_student.py définit tous les tests unitaires s'appliquant au fichier cli_student.py
+    * Les fichiers cli_common.py et cli_misc ne sont pas testés car les fonctions sont soit simples, robustes,éprouvées et elle mêmes utilisées dans les tests unitaires pour les fichiers cli_admin.py et cli_student.py (toutes les fonctions liées à pickle), soit difficilement testables (les fonctions d'affichage console).
+3. Pour le package gui :
+    * [greg c'est pour toi tout ça]
+
+## Le package classes.unit_testing
+
