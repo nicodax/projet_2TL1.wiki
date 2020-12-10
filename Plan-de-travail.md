@@ -12,7 +12,7 @@
 * <del>Ecriture de la description des outils utilisés !</del>
 
 ## Mercredi 09/12:
-* Tests unitaires cli.
+* <del>Tests unitaires cli.</del>
 * Programmation par contrat: tests unitaires (GUI).
 * Explication choix des valeurs des tests.
 
