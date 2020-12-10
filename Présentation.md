@@ -32,3 +32,8 @@ Chacun des packages ci-dessus possède son propre set de tests unitaires. Ceux-c
 
 ## Le package classes.unit_testing
 
+## Le package cli.unit_testing
+
+## Le package gui.unit_testing
+
+[greg c'est pour toi]
