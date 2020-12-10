@@ -28,3 +28,5 @@
 
 * [Présentation](https://github.com/nicodax/projet_2TL1/wiki/Présentation)
 * [classes.unit_testing](https://github.com/nicodax/projet_2TL1/wiki/classes.unit_testing)
+* [cli.unit_testing](https://github.com/nicodax/projet_2TL1/wiki/cli.unit_testing)
+* [gui.unit_testing](https://github.com/nicodax/projet_2TL1/wiki/gui.unit_testing)
