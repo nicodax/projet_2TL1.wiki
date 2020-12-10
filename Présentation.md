@@ -11,7 +11,7 @@ Nous avons organisé le code en différents packages :
     * Le fichier cli_student définit toutes les fonctions nécessaires a la gestion des commandes utilisateur (commandes de fonctionnement du programme)
     * Le fichier cli_common définit toutes les fonctions utilisées a fois pour la gestion des commandes administrateur et utilisateur
     * Le fichier cli_misc définit toutes les fonctions d'affichage console et de gestion des données persistantes du programme
-3. Le package gli comprend les scripts permettant la gestion des opérations de l'utilisateur dans l'interface graphique :
+3. Le package gui comprend les scripts permettant la gestion des opérations de l'utilisateur dans l'interface graphique :
     * [greg]
 
 ## Présentation de l'organisation des tests unitaires :
