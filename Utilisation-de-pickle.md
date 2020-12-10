@@ -65,4 +65,4 @@ Cette fonction permet de récupérer une instance (spécifiée par son nom pathn
 Prenons pour exemple un fichier files/hello_world.txt. Pour accéder à son instance au sein du programme, la commande suivante est nécessaire :
 <p align="center">hello_world_instance = cli.cli_misc.pickle_get_file_if_owned("files/hello_world.txt", <Student class object>)</p>
 
-Notons que cette fonction peut être utilisée pour rapidement déterminer si un fichier existe au sein du programme ou appartient à un utilisateur spécifique. Chacun de ces deux cas génère une exception spécifique.
+Notons que cette fonction peut être utilisée pour rapidement déterminer si un fichier existe au sein du programme ou appartient à un utilisateur spécifique. Chacun de ces deux cas génère une exception spécifique qui peut être interprétée et utilisée au sein du programme.
