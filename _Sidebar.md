@@ -27,4 +27,4 @@
 **Tests unitaires**
 
 * [Présentation](https://github.com/nicodax/projet_2TL1/wiki/Présentation)
-* [Module cli](https://github.com/nicodax/projet_2TL1/wiki/Module-cli)
+* [classes.unit_testing](https://github.com/nicodax/projet_2TL1/wiki/classes.unit_testing)
