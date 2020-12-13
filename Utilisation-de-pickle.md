@@ -43,10 +43,10 @@ Reprenons l'exemple de l'utilisateur administrateur root. Pour sauvegarder all_a
 Cette fonction permet de récupérer un, plusieurs ou tous les dictionnaires stockés par pickle.
 La fonction retourne une liste de cinq éléments :
 * L'élément d'index 0 correspondra toujours à all_students si l'argument student_arg==True
-* L'élement d'indec 1 correspondra toujours à all_admins si l'argument admins_arg==True
-* L'élement d'indec 2 correspondra toujours à all_files si l'argument all_files==True
-* L'élement d'indec 3 correspondra toujours à all_courses si l'argument all_courses==True
-* L'élement d'indec 4 correspondra toujours à id_dict si l'argument id_dict==True
+* L'élement d'index 1 correspondra toujours à all_admins si l'argument admins_arg==True
+* L'élement d'index 2 correspondra toujours à all_files si l'argument all_files==True
+* L'élement d'index 3 correspondra toujours à all_courses si l'argument all_courses==True
+* L'élement d'index 4 correspondra toujours à id_dict si l'argument id_dict==True
 
 Reprenons l'exemple de l'utilisateur administrateur root. Pour accéder à all_admins (et donc à root), l'appel suivant est nécessaire :
 <p align="center">all_students = cli.cli_misc.pickle_get(admins_arg=True)[1]</p>
