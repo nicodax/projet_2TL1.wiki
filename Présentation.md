@@ -12,8 +12,8 @@ Nous avons organisé le code en différents packages :
     * Le fichier cli_common définit toutes les fonctions utilisées a fois pour la gestion des commandes administrateur et utilisateur
     * Le fichier cli_misc définit toutes les fonctions d'affichage console et de gestion des données persistantes du programme
 3. Le package gui comprend les scripts permettant la gestion des opérations de l'utilisateur dans l'interface graphique :
-    * Le fichier interface_graphique.py définit toutes les fonctions lancée depuis l'application pour la gestion de fichier et de fenetre.
-    * Le fichier windows.py definit les classes indiquant la constructions des fenetres et du visuel de l'application.
+    * Le fichier main.py définit toutes les fonctions lancée depuis l'application pour la gestion de fichier et de fenetre.
+    * Le fichier buildWindow.kv contient la construction des fenetres et du visuel de l'application.
 
 ## Présentation de l'organisation des tests unitaires :
 
@@ -29,5 +29,4 @@ Chacun des packages ci-dessus possède son propre set de tests unitaires. Ceux-c
     * Le fichier unittest_cli_student.py définit tous les tests unitaires s'appliquant au fichier cli_student.py
     * Les fichiers cli_common.py et cli_misc ne sont pas testés car les fonctions sont soit simples, robustes,éprouvées et elle mêmes utilisées dans les tests unitaires pour les fichiers cli_admin.py et cli_student.py (toutes les fonctions liées à pickle), soit difficilement testables (les fonctions d'affichage console).
 3. Pour le package gui :
-    * Le fichier unittest_interface.py définit tous les tests unitaires s'appliquant au fichier interfaces_graphique.py
-    * Le fichier unittest_windows.py définit tous les tests unitaires s'appliquant au fichier windows.py
+    * Le fichier unittest_interface.py définit tous les tests unitaires s'appliquant au fichier main.py.
