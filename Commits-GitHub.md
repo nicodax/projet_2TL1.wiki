@@ -26,4 +26,4 @@
 * Nous avons commencé a, laborieusement, optimiser l'ergonomie de notre interface graphique avec des listes déroulantes le 15/12 (commit 90d598881ccb6b0125782ad693f150c0eb8f609c)
 * Nous avons continué à optimiser l'ergonomie, pour finalement abandonner les listes déroulantes jusqu'au 16/12
 * Nous avons finalisés l'implémentation des docstrings pour toutes les fonctions du module gui le 16/12 (commit f7b6e54a9a3afc99d1836eeaf866a5028bc4c041)
-* Nous avons paufiné le rendu final de l'interface graphique et du programme le 16/12 (commit à venir [A COMPLETER UNE FOIS FAIT)
+* Nous avons paufiné le rendu final de l'interface graphique et du programme le 16/12 (commit à venir [A COMPLETER UNE FOIS FAIT])
