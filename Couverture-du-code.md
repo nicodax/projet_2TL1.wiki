@@ -1,1 +1,1 @@
-temp
+<p align="center">[[images/code_coverage.png]]</p>
