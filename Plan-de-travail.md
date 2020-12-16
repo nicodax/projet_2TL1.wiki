@@ -13,16 +13,16 @@
 
 ## Mercredi 09/12:
 * <del>Tests unitaires cli.</del>
-* Programmation par contrat: tests unitaires (GUI).
+* <del>Programmation par contrat: tests unitaires (GUI).</del>
 * <del>Explication choix des valeurs des tests pour les modules classes et cli</del>
-* Explication choix des valeurs des tests pour le module gui
+* <del>Explication choix des valeurs des tests pour le module gui</del>
 
 ## Jeudi 10/12:
-* Expications du fonctionnement des fonctions du module cli.cli_misc
+* <del>Expications du fonctionnement des fonctions du module cli.cli_misc</del>
 * <del>Commentaires du code là où c'est nécessaire</del>
 
 ## Jeudi 10/12 à dimanche 13/12:
-* Avancement de l'interface graphique.
+* <del>Avancement de l'interface graphique.</del>
 
 ## Lundi 14/12:
-* Derniere entrevue.
+* <del>Derniere entrevue.</del>
