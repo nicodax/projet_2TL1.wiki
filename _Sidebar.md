@@ -34,3 +34,4 @@
 **Code**
 
 * [pickle](https://github.com/nicodax/projet_2TL1/wiki/Utilisation-de-pickle)
+* [couverture du code(https://github.com/nicodax/projet_2TL1/wiki/Couverture-du-code)
